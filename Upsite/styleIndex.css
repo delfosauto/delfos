@@ -1,0 +1,101 @@
+@charset "UTF-8";
+
+/*Head*/
+.menu__default-hero {
+    margin: 0 auto;
+    padding: 0px 0px 0px 10px;
+    display: flex;
+    align-items: center;
+    height: 50px;
+    width: 100%;
+    position: fixed;
+    z-index: 9999;
+    background-color: rgba(128, 128, 128, 0.3);
+    color: var(--PrimaryCompany1);
+    box-shadow: 3px 5px 5px rgba(0, 0, 0, 0.2);
+}
+
+.menu__default-hero--btn {
+    background: transparent;
+    border: none;
+}
+
+.menu__default-hero--ico {
+    color: black;
+    font-size: 40px !important;
+    background: transparent;
+    box-sizing: border-box;
+}
+
+/*Main*/
+.hero__secction-begin {
+    height: 852px;
+    background-image: linear-gradient(to bottom, rgba(128, 128, 128, 0.2)), url(imagens/Fundo_seccão_hero-cel--rev5.jpeg);
+    background-size: contain;
+    background-position: center;
+
+}
+
+
+.hero__secction-begin--top {
+    padding-top: 150px;
+    border: 1px solid black;
+}
+
+.menu__default--logo {
+    flex-grow: 1;
+    text-align: center;
+}
+
+.menu__default--logo>a>img {
+    width: 250px;
+
+}
+
+.hero__secction-begin--middle {
+    border: 3px solid red;
+    padding-top: 100px;
+    padding-bottom: 310px;
+    display: flex;
+    justify-content: center;
+}
+.hero__secction-begin--middle---icon{
+    width: 115px;
+    height: 95px;
+    text-align: center;
+}
+
+.hero__secction-begin--bottom {
+    border: 3px solid green;
+    text-align: center;
+    color: var(--EmphasysWhite);
+}
+
+.hero__secction-dados {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    gap: 50px;
+}
+
+.hero__secction-dados--base {
+    width: 130px;
+    height: 110px;
+    border: 1px solid black;
+    text-align: center;
+    border-radius: 15px;
+}
+.hero__secction-carrocel{
+    text-align: center;
+}
+
+.hero__secction-service>h1{
+    text-align: center;
+}
+
+.hero__secction-service--divfig {
+    width: 100%;
+    height: 120px;
+    object-fit: contain;
+    object-position: center;
+}

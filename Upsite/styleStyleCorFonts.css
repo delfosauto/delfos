@@ -1,0 +1,41 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+
+    /*Cores*/
+    --PrimaryCompany1: rgb(11, 30, 54);
+    --PrimaryCompany2: #111827;
+    --PrimaryCompanyActive: #1E293B;
+    --PrimaryCompanyEmph: #465694;
+    --FocusBuy: #ff6620;
+    --Emprasy__Active--Buy: #661a01;
+    --FocusInvest: #00c853;
+    --Emprasy__Active--Invest: #163300;
+    --FocusLike: #EF4444;
+    /* --FocusInvestActive: rgb(6, 95, 70); */
+    --EmphasysWhite: #FFFFFF;
+    --ContentTxt: #374151;
+    --ContentLabel: #6b7280;
+    --SectionDiv: #e2e8f0;
+    --SectionDiv2: #f5f5f5;
+    --SectionBack: #f8fafc;
+    --cor-titulo: #121212;
+    --cor-text: #2b2b2b;
+    /*Fote*/
+    --fontMain: 'Montserrat', sans-serif;
+}
+
+/*Config global*/
+*{
+    margin: 0px;
+    padding: 0px;
+   
+}
+html, body{
+    width: 100%;
+    max-width: 100%;
+}
+
