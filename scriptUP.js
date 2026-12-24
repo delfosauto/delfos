@@ -1,15 +1,13 @@
 
-
+/*Defição de constatntes local*/
 const links = document.querySelectorAll("a");
-let AsBuy = document.querySelectorAll('.As_buy');
-let AsInvest = document.querySelectorAll(".As_Invest");
-let perfil = localStorage.getItem("TypeCustomer");
 let TitleSeach = document.getElementById("sectioTitleSeach");
+
+
 if (perfil === "InvesCust") {
     AsBuy.forEach(function (b) { return b.style.display = `none`; });
     AsInvest.forEach(function (a) { return a.style.display = `block`; });
     TitleSeach.innerHTML = "Oportunidades de investimento em cotas"
-
 }
 else {
     AsBuy.forEach(function (b) {
@@ -58,12 +56,12 @@ function onchoise() {
         window.location.href = "listcarbuy.html";
     }
 }
-//Change page profile 
+/*Salva em LocalStore o tipo de cliente*/
 function typeCustomer(type) {
     let valor = type.dataset.customer;
     localStorage.setItem("TypeCustomer", valor);
 }
-
+/*Salva em LocalStore o último carro clicado*/
 function TypeIdCar(IdCar) {
     let valor = IdCar.dataset.idlink;
     localStorage.setItem("IdLink", valor);

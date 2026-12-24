@@ -1,347 +1,300 @@
-<DOCTYPE html>
-    <html lang="PT-BR">
+<!DOCTYPE html>
+<html lang="pt-br">
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Delfos</title>
-        <!--Import Css global-->
-        <link rel="stylesheet" href="styleCorFonts.css">
-        <link rel="stylesheet" href="StyleMenuUP.css">
-        <!--Import CSS specific-->
-        <link rel="stylesheet" href="styleIndexKnows.css">
-        <!--Import Script global-->
-        <script src="scriptUP.js" defer></script>
-        <!--Import fonts-->
-        <link rel="stylesheet"
-            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delfos home</title>
+    <!--Import Css global-->
+    <link rel="stylesheet" href="styleStyleCorFonts.css">
+    <link rel="stylesheet" href="styleMenFoot.css">
+    <!--Import CSS specific-->
+    <link rel="stylesheet" href="styleIndex.css">
+    <!--Import Script global-->
+    <script src="script-dados.js" defer></script>
+    <script src="script-Global.js" defer></script>
+    <!--Import Script specific-->
+    <script src="scriptIndex.js" defer></script>
 
-    <body>
-        <header class="menu__default">
-            <nav>
-                <button onclick="opemenu()">
-                    <span style="font-size: 30px;" class="material-symbols-outlined menu-icon">menu</span>
-                </button>
+    <!--Import fonts-->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+</head>
 
-                <div class="headFoot--Company" id="menu">
-                    <button onclick="ofmenu()"><span style="font-size: 30px;"
-                            class="material-symbols-outlined menu-icon">close</span></button>
-                    <ul style="list-style: none;">
-                        <li><a href="index.html">Página inicial</a></li>
-                        <li><a href="index.html#LineBuy">Como funciona</a></li>
-                        <li><a href="listcarbuy.html">Comprar Viatura</a></li>
-                        <li><a href="listcarbuy.html">Investir em cotas</a></li>
-                        <li><a href="formOther.html">Formulário Importar carro</a></li>
-                        <li><a>Perguntas frequentes</a></li>
-                    </ul>
-                </div>
-            </nav>
+<body>
+    <header class="menu__default-hero">
+        <nav>
+            <button onclick="opemenu()" class="menu__default-hero--btn">
+                <span class="material-symbols-outlined menu__default-hero--ico">menu</span>
+            </button>
+        </nav>
+    </header>
+    
+    <dialog class="Hero__div--seach" id="seach">
+        <div>
+            <h3>Buscar como:</h3>
+        </div>
+        <div>
+            <div>
+                <a data-customer="buyCust" href="listcarbuy.html"
+                    class="button__default button__default--buy-seach typeCustomer">Comprador</a>
+            </div>
+            <div>
+                <a data-customer="InvesCust" href="listcarbuy.html"
+                    class="button__default button__default--invest-seach typeCustomer">Investidor</a>
+            </div>
+        </div>
+    </dialog>
+    <section class="hero__secction-begin">
+        <article class="hero__secction-begin--top">
             <div class="menu__default--logo">
                 <a href="index.html"><img src="imagens/logo rev1.png" alt=""></a>
-                <p style=" margin-bottom: 0px;" class="">STAND CAR Importações</p>
+                <h2 style=" margin-top: 10px;">Importações de Viaturas </h2>
             </div>
+        </article>
+        <article class="hero__secction-begin--middle">
 
-        </header>
-
-        <main>
-            <div style="height: 51px;">Faixa menu</div>
-            <div class="mascara" id="mascara" onclick="ofmenu()"></div>
-            <section>
-                <article>
-                    <div class="hero__secction  hero__secction--buy">
-                        <div class="hero__secction--subdiv article__more--paragrafo">
-                            <div>
-                                <p class=" herobuy--titulo">Importar carro para si</p>
-                                <p class="herobuy--texto">Importe a sua viatura com <span class="Hero_textDestaq">até
-                                        30%</span> de poupança face ao
-                                    mercado nacional.</p>
-                                <p class="herobuy--apoio">Tratamos de todo o processo com entrega chave na mão.</p>
-                            </div>
-                            <div class="Hero__button--default">
-                                <a onclick="typeCustomer(this)" data-customer="buyCust" href="listcarbuy.html"
-                                    class="button__default button__default--buy ">Carros Selecionados</a>
-                                <a style="text-decoration: underline; " href="#LineBuy" class="button__default--more ">Como
-                                    Funciona</a>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-
-                <div class="Hero__div--destaq">
-                    <h2>Viaturas em destaque</h2>
-                    <a onclick="onchoise()">Ver todos</a>
+            <div class="hero__secction-begin--middle---icon">
+                <span class="material-symbols-outlined ">globe</span>
+                <p>VIATURAS IMPORTADAS</p>
+            </div>
+            <div class="hero__secction-begin--middle---icon">
+                <span class="material-symbols-outlined ">shield</span>
+                <p>ORIGEM GARANTIDA</p>
+            </div>
+            <div class="hero__secction-begin--middle---icon">
+                <span class="material-symbols-outlined ">directions_car</span>
+                <p>MELHORES MARCAS</p>
+            </div>
+        </article>
+        <article class="hero__secction-begin--bottom">
+            <p>Importar para investir</p>
+            <p>ou Importar para si</p>
+            <div class="button__default button__default-hero">
+                <a href="#destaque">Viaturas em destaques</a>
+                <span class="material-symbols-outlined ">keyboard_arrow_right</span>
+            </div>
+        </article>
+    </section>
+    <section class="hero__secction-dados">
+        <div class="hero__secction-dados--base">
+            <p>Carros importados</p>
+            <p>+17</p>
+        </div>
+        <div class="hero__secction-dados--base">
+            <p>Investidores ativos</p>
+            <p>+5</p>
+        </div>
+    </section>
+    <section class="hero__secction-grade">
+        <div style="height: 50px;" id="destaque"></div>
+        <a class="hero__secction-grade--h2" id="hero__secction-grade--h2Up_ID">
+            <h2 style="margin-bottom: 24px;">Viaturas em destaque</h2>
+            <span class="material-symbols-outlined hero__secction-grade--h2---icon">arrow_forward</span>
+        </a>
+        <div class="hero__secction-grade--div" id="17744677">
+            <figure>
+                <img class="hero__secction-grade--fotoCar" id="foto_0" alt="" title="">
+            </figure>
+            <div class="hero__secction-grade--Tilulo">
+                <h2><span id="fabri_0"></span> <span id="mod_0"></span> <span id="versao_0"></span>
+                </h2>
+            </div>
+            <div class="hero__secction-grade--spamFig">
+                <div>
+                    <span class="material-symbols-outlined section--Txt">pin_road_2</span>
+                    <span id="km_0" class="section--Labe"></span><span> mil</span>
                 </div>
-                <div class="Hero__div--seach" id="seach">
-                    <div>
-                        <h3>Buscar como:</h3>
-                    </div>
-                    <div>
-                        <a onclick="typeCustomer(this)" data-customer="buyCust" href="listcarbuy.html"
-                            class="button__default button__default--buy ">Comprador</a>
-                        <a onclick="typeCustomer(this)" data-customer="InvesCust" href="listcarbuy.html"
-                            class="button__default button__default--invest">Investidor</a>
-                    </div>
+                <div>
+                    <span class="material-symbols-outlined section--Txt">local_gas_station</span>
+                    <span id="gas_0" class="section--Labe"></span>
                 </div>
-            </section>
+                <div><span class="material-symbols-outlined section--Txt">calendar_month
+                    </span> <span id="ano_0" class="section--Labe"></span>
+                </div>
+            </div>
+        </div>
+        <div class="hero__secction-grade--div" id="1115024">
+            <figure>
+                <img class="hero__secction-grade--fotoCar" id="foto_1" alt="" title="">
+            </figure>
+            <div class="hero__secction-grade--Tilulo">
+                <h2><span id="fabri_1"></span> <span id="mod_1"></span> <span id="versao_1"></span>
+                </h2>
+            </div>
+            <div class="hero__secction-grade--spamFig">
+                <div>
+                    <span class="material-symbols-outlined section--Txt">pin_road_2</span>
+                    <span id="km_1" class="section--Labe"></span><span> mil</span>
+                </div>
+                <div>
+                    <span class="material-symbols-outlined section--Txt">local_gas_station</span>
+                    <span id="gas_1" class="section--Labe"></span>
+                </div>
+                <div><span class="material-symbols-outlined section--Txt">calendar_month
+                    </span> <span id="ano_1" class="section--Labe"></span>
+                </div>
+            </div>
+        </div>
+        <div class="hero__secction-grade--div" id="218943">
+            <figure>
+                <img class="hero__secction-grade--fotoCar" id="foto_2" alt="" title="">
+            </figure>
+            <div class="hero__secction-grade--Tilulo">
+                <h2><span id="fabri_2"></span> <span id="mod_2"></span> <span id="versao_2"></span>
+                </h2>
+            </div>
+            <div class="hero__secction-grade--spamFig">
+                <div>
+                    <span class="material-symbols-outlined section--Txt">pin_road_2</span>
+                    <span id="km_2" class="section--Labe"></span><span> mil</span>
+                </div>
+                <div>
+                    <span class="material-symbols-outlined section--Txt">local_gas_station</span>
+                    <span id="gas_2" class="section--Labe"></span>
+                </div>
+                <div><span class="material-symbols-outlined section--Txt">calendar_month
+                    </span> <span id="ano_2" class="section--Labe"></span>
+                </div>
+            </div>
+        </div>
 
-            <section class="hero__section--slide">
+        <a class="hero__secction-grade--h2" id="hero__secction-grade--h2Down_ID">
+            <h2 style="margin-bottom: 24px;">Ver todos</h2>
+            <span class="material-symbols-outlined hero__secction-grade--h2---icon">arrow_forward</span>
+        </a>
 
-                <article class="hero__article--slide">
-                    <div>
-                        <img src="compras/174497.png" alt="">
-                    </div>
-                    <div>
-                        <span class="Hero__slide--informarName">Audi A3 Sportback Attraction</span>
-                        <div class="Hero__slide--informarTag">
-                            <div>
-                                <span class="material-symbols-outlined">
-                                    calendar_month
-                                </span> <span>2017</span>
-                            </div>
-                            <div>
-                                <span class="material-symbols-outlined">pin_road_2</span>
-                                <span>180 mil</span>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-                <article class="hero__article--slide">
-                    <div>
-                        <img src="compras/17744677.png" alt="">
-                    </div>
-                    <div>
-                        <span class="Hero__slide--informarName">Audi A3 Sportback Attraction</span>
-                        <div class="Hero__slide--informarTag">
-                            <div>
-                                <span class="material-symbols-outlined">
-                                    calendar_month
-                                </span> <span>2017</span>
-                            </div>
-                            <div>
-                                <span class="material-symbols-outlined">pin_road_2</span>
-                                <span>180 mil</span>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-                <article class="hero__article--slide">
-                    <div>
-                        <img src="compras/392117.png" alt="">
-                    </div>
-                    <div>
-                        <span class="Hero__slide--informarName">Audi A3 Sportback Attraction</span>
-                        <div class="Hero__slide--informarTag">
-                            <div>
-                                <span class="material-symbols-outlined">
-                                    calendar_month
-                                </span> <span>2017</span>
-                            </div>
-                            <div>
-                                <span class="material-symbols-outlined">pin_road_2</span>
-                                <span>180 mil</span>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-            </section>
-
-            <div class="line--horiztone" ></div>
-            <article>
-                <div class="hero__secction hero__secction--invest">
-                    <div class="hero__secction--subdiv-invest">
-                        <div>
-                            <h1 class="heroinvest--titulo">Invista na importação de viaturas e lucre com a revenda.
-                            </h1>
-                            <p class="heroinvest--texto">Junte-se a grupos de investimento.
-                            </p>
-                            <p class="heroinvest--apoio">
-                                Ponha a sua poupança a render.</p>
-                        </div>
-                        <div class="Hero__button--default">
-                            <a onclick="typeCustomer(this)" data-customer="InvesCust" href="listcarbuy.html"
-                                class="button__default button__default--invest ">Simular investimento</a>
-                            <!-- <a href="#LineInvest" class="button__default button__default--more ">Como
-                                Funciona</a> -->
-                        </div>
-                    </div>
+    </section>
+    <section class="hero__secction-service">
+        <h1 style="padding-top: 38px;">Nossos serviços</h1>
+        <article class="hero__secction-service--art">
+            <img class="hero__secction-service--divfig1" src="imagens/MoreKnowInvestBackRev3.png">
+            <div class="hero__secction-service--divknow" id="hero__secction-service--divknowIDInv"
+                onclick="Mandrake(this.id)">
+                <h2 style="font-size: 5.8vw;">Ser um investidor de importação</h2>
+                <span class="material-symbols-outlined hero__secction-service--divknow--icon"
+                    id="secction__moreInvest--icon">keyboard_arrow_down</span>
+            </div>
+        </article>
+        <section class="secction__moreInvest divOculta" id="secction__moreInvest">
+            <article class="article__moreInvest">
+                <div>
+                    <span style="font-size: 40px;" class="material-symbols-outlined menu-icon">no_crash</span>
+                    <h3>Escolha a Viatura</h3>
+                </div>
+                <div>
+                    <p class="section--Label article__more--paragrafo"><br>Selecione uma viatura e defina o valor de
+                        investimento(cotas).</p>
                 </div>
             </article>
-            <section class="secction__moreInvest" id="MoreKnowInvest">
-
-                <div><img class="secction__more--img" src="imagens/MoreKnowInvestBackRev3.png" alt=""></div>
-                <h2>Descubra como funciona o nosso modelo de cotas com potencial de retorno</h2>
+            <article class="article__moreInvest">
                 <div>
-                    <article class="article__moreInvest">
-                        <div>
-                            <span style="font-size: 40px;" class="material-symbols-outlined menu-icon">no_crash</span>
-                            <h3>Escolha a Viatura</h3>
-                        </div>
-                        <div>
-                            <p class="section--Label article__more--paragrafo"><br>Selecione uma viatura e defina o valor de investimento(cotas).</p>
-                        </div>
-                    </article>
-                    <article class="article__moreInvest">
-                        <div>
-                            <div class="article__moreInvest--DivCicle">
-                                <span style="font-size: 30px;"
-                                    class="material-symbols-outlined menu-icon">thumb_up</span>
-                            </div>
-                            <h3>Aceite do Contrato</h3>
-                        </div>
-                        <div class="article__more--paragrafo">
-                            <p class="section--Label">Aprove o contrato e garanta a sua reserva. Quando a meta de investidores é atingida, iniciaremos a importação. </p>
-                        </div>
-                    </article>
-                    <article class="article__moreInvest">
-                        <div>
-                            <span style="font-size: 40px;"
-                                class="material-symbols-outlined menu-icon">calendar_month</span>
-                            <h3>Período de Rendimento</h3>
-                        </div>
-                        <div class="article__more--paragrafo">
-                            <p class="section--Label">O seu investimento tem um prazo de 60 ou 90 dias. O retorno
-                                não depende da venda do veículo.</p>
-                        </div>
-                    </article>
-                    <article class="article__moreInvest">
-                        <div>
-                            <span style="font-size: 40px;" class="material-symbols-outlined menu-icon">local_atm</span>
-                            <h3>Receba o Capital + Rendimento</h3>
-                        </div>
-                        <div class="article__more--paragrafo">
-                            <p class="section--Label">Concluído o prazo, o valor aplicado e o rendimento são creditados
-                                diretamente na sua conta bancária.</p>
-                        </div>
-                    </article>
+                    <div class="article__moreInvest--DivCicle">
+                        <span style="font-size: 30px;" class="material-symbols-outlined menu-icon">thumb_up</span>
+                    </div>
+                    <h3>Aceite do Contrato</h3>
                 </div>
-            </section>
-            <div class="More__button--default">
-                <a onclick="typeCustomer(this)" data-customer="InvesCust" href="listcarbuy.html"
-                    class="button__default button__default--invest">Ver Oportunidades</a>
-            </div>
-            <div class="line--horiztone" id="LineBuy"></div>
-            <section class="secction__moreBuy" id="MoreKnowBuy">
-                <div><img class="secction__more--img" src="imagens/MoreKnowBuy.png" alt=""></div>
-                <h2 class="section--Title">Como funciona a importação de viaturas</h2>
+                <div class="article__more--paragrafo">
+                    <p class="section--Label">Aprove o contrato e garanta a sua reserva. Quando a meta de investidores é
+                        atingida, iniciaremos a importação. </p>
+                </div>
+            </article>
+            <article class="article__moreInvest">
                 <div>
-                    <article class="article__moreBuy  article__moreBuy1">
-                        <div>
-                            <span style="font-size: 30px;" class="material-symbols-outlined menu-icon">search</span>
-                            <h3>Escolha a viatura</h3>
-                        </div>
-                        <div class="article__more--paragrafo">
-                            <p class="section--Label">Escolha nos nossos destaques ou <a style="text-decoration: underline;" href="">solicite uma simulação</a> gratuita
-                                para a viatura que
-                                procura.</p>
-                        </div>
-                    </article>
-                    <article class="article__moreBuy article__moreBuy2">
-                        <div>
-                            <div style="border: 1.5px solid #ff5200; border-radius: 20px;padding: 4px;">
-                                <span style="font-size: 30px;"
-                                    class="material-symbols-outlined menu-icon">thumb_up</span>
-                            </div>
-                            <h3>Aceite da proposta</h3>
-                        </div>
-                        <div class="article__more--paragrafo">
-                            <p class="section--Label">Receba a minuta do contrato para análise e aprovação formal,
-                                garantindo total segurança jurídica no processo.</p>
-                        </div>
-                    </article>
-                    <article class="article__moreBuy article__moreBuy3">
-                        <div>
-                            <span style="font-size: 35px;" class="material-symbols-outlined menu-icon">map_search</span>
-                            <h3>Transporte </h3>
-                        </div>
-                        <div class="article__moreBuy--div">
-                        </div>
-                        <div class="article__more--paragrafo">
-                            <p class="section--Label">Você acompanha tudo: atualizações do transporte, localização e
-                                estado da regularização.</p>
-                        </div>
-                    </article>
-                    <article class="article__moreBuy article__moreBuy4">
-                        <div>
-                            <span style="font-size: 35px;" class="material-symbols-outlined menu-icon">key</span>
-                            <h3>Receba a chave na mão</h3>
-                        </div>
-                        <div class="article__moreBuy--div">
-
-
-                        </div>
-                        <div class="article__more--paragrafo">
-                            <p class="section--Label">Tratamos do IMT, matrículas, impostos, e check-up técnico
-                                completo. Recebe a viatura pronta circular à sua porta. </p>
-                        </div>
-                    </article>
+                    <span style="font-size: 40px;" class="material-symbols-outlined menu-icon">calendar_month</span>
+                    <h3>Período de Rendimento</h3>
                 </div>
-            </section>
-            <div class="More__button--default">
-                <a onclick="typeCustomer(this)" data-customer="buyCust" href="listcarbuy.html"
-                    class="button__default button__default--buy ">Carros Selecionados</a>
-                <a href="" class="button__default--ask">Pedir Simulação</a>
-            </div>
-            
-            
-            <div class="line--horiztone"></div>
-            <section>
-                <div class="secction__socialvalid--ask">
-                    <h class="section--Title">Dúvidas</h2>
-                        <p class="section--Label">Estamos prontos para o ajudar a importar a sua próxima viatura ou
-                            rentabilizar o seu capital</p>
-                        <a class="section--Label " style="text-decoration: underline;" href="">
-                            Perguntas frequentes
-                        </a>
+                <div class="article__more--paragrafo">
+                    <p class="section--Label">O seu investimento tem um prazo de 60 ou 90 dias. O retorno
+                        não depende da venda do veículo.</p>
                 </div>
-            </section>
-        </main>
-
-        <footer class="headFoot--Company foot__default">
-            <div class="">
-                <h2>Siga-nos</h2>
-
-                <p><svg width="15" height="15" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <!-- Fundo quadrado arredondado -->
-                        <rect x="2" y="2" width="20" height="20" rx="4" ry="4" fill="#1877F2" />
-                        <!-- Letra F -->
-                        <path d="M14 7h-1.5c-1.1 0-2 .9-2 2v2H9v3h1.5v4h3v-4H15v-3h-1.5V9h1.5V7z" fill="#FFFFFF" />
-                    </svg>
-
-                    <span>Facebook</span>
-                </p>
-                <p><svg width="15" height="15" viewBox="0 0 24 24" fill="red">
-                        <path
-                            d="M23.5 6.2s-.2-1.7-.8-2.4c-.8-.9-1.6-.9-2-1C17.3 2.5 12 2.5 12 2.5h-.1s-5.3 0-8.7.3c-.4.1-1.2.1-2 1-.6.7-.8 2.4-.8 2.4S0 8.1 0 10v1.9c0 1.9.2 3.8.2 3.8s.2 1.7.8 2.4c.8.9 1.9.9 2.4 1 1.7.2 7.4.3 7.4.3s5.3 0 8.7-.3c.4-.1 1.2-.1 2-1 .6-.7.8-2.4.8-2.4s.2-1.9.2-3.8V10c0-1.9-.2-3.8-.2-3.8zM9.7 14.6V7.9l6.4 3.4-6.4 3.3z" />
-                    </svg>
-
-                    <span>Youtube</span>
-                </p>
-                <p><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                        <path
-                            d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 5.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm6.5-.9a1.1 1.1 0 1 1-1.1-1.1 1.1 1.1 0 0 1 1.1 1.1z" />
-                    </svg>
-
-                    <span>Instagram</span>
-                </p>
-                <h2>Serviço de apoio ao cliente</h2>
-                <p>Apoio ao Cliente: +351 210 000 000</p>
-                <p>(Seg a Sex: 09h - 18 h)</p>
-                <p>E-mail: contato@suaempresa.pt</p>
-                <p>Sede: Leiria, Portugal</p>
-                <h2>Sobre nós</h2>
-                <p>Políticas de Cookies</p>
-                <p>Políticas de Privacidade</p>
-                <p>Livro de Reclamações online</p>
-                <p>Resolução Alternativa de Litígios (RAL)</p>
-                <h2>Isenção de Responsabilidade / Nota Legal</h2>
-                <p>"Aviso Legal: Os rendimentos passados não garantem rentabilidades futuras. As estimativas de lucro
-                    baseiam-se em análises do mercado automóvel nacional. Consulte sempre os Termos e Condições antes de
-                    participar em qualquer oportunidade de investimento participado."</p>
+            </article>
+            <article class="article__moreInvest">
+                <div>
+                    <span style="font-size: 40px;" class="material-symbols-outlined menu-icon">local_atm</span>
+                    <h3>Receba o Capital + Rendimento</h3>
+                </div>
+                <div class="article__more--paragrafo">
+                    <p class="section--Label">Concluído o prazo, o valor aplicado e o rendimento são creditados
+                        diretamente na sua conta bancária.</p>
+                </div>
+            </article>
+        </section>
+        <article class="hero__secction-service--art">
+            <img class="hero__secction-service--divfig2" src="imagens/MoreKnowBuy.png">
+            <div class="hero__secction-service--divknow" id="hero__secction-service--divknowIDBuy"
+                onclick="Mandrake(this.id)">
+                <h2 style="font-size: 5.5vw;">Como adquirir uma viatura para si</h2>
+                <span class="material-symbols-outlined hero__secction-service--divknow--icon"
+                    id="secction__moreBuy--icon">keyboard_arrow_down</span>
             </div>
-        </footer>
-    </body>
+        </article>
+        <section class="secction__moreBuy divOculta" id="secction__moreBuy">
+            <article class="article__moreBuy  article__moreBuy1">
+                <div>
+                    <span style="font-size: 30px;" class="material-symbols-outlined menu-icon">search</span>
+                    <h3>Escolha a viatura</h3>
+                </div>
+                <div class="article__more--paragrafo">
+                    <p class="section--Label">Escolha nos nossos destaques ou <a style="text-decoration: underline;"
+                            href="">solicite uma simulação</a> gratuita
+                        para a viatura que
+                        procura.</p>
+                </div>
+            </article>
+            <article class="article__moreBuy article__moreBuy2">
+                <div>
+                    <div style="border: 1.5px solid #ff5200; border-radius: 20px;padding: 4px;">
+                        <span style="font-size: 30px;" class="material-symbols-outlined menu-icon">thumb_up</span>
+                    </div>
+                    <h3>Aceite da proposta</h3>
+                </div>
+                <div class="article__more--paragrafo">
+                    <p class="section--Label">Receba a minuta do contrato para análise e aprovação formal,
+                        garantindo total segurança jurídica no processo.</p>
+                </div>
+            </article>
+            <article class="article__moreBuy article__moreBuy3">
+                <div>
+                    <span style="font-size: 35px;" class="material-symbols-outlined menu-icon">map_search</span>
+                    <h3>Transporte </h3>
+                </div>
+                <div class="article__moreBuy--div">
+                </div>
+                <div class="article__more--paragrafo">
+                    <p class="section--Label">Você acompanha tudo: atualizações do transporte, localização e
+                        estado da regularização.</p>
+                </div>
+            </article>
+            <article class="article__moreBuy article__moreBuy4">
+                <div>
+                    <span style="font-size: 35px;" class="material-symbols-outlined menu-icon">key</span>
+                    <h3>Receba a chave na mão</h3>
+                </div>
+                <div class="article__moreBuy--div">
 
 
-    </html>
+                </div>
+                <div class="article__more--paragrafo">
+                    <p class="section--Label">Tratamos do IMT, matrículas, impostos, e check-up técnico
+                        completo. Recebe a viatura pronta circular à sua porta. </p>
+                </div>
+            </article>
+        </section>
+    </section>
+    <section class="hero__secction-validacionClient">
+        <article>
+            <div class="secction__socialvalid--ask">
+                <h class="section--Title">Dúvidas</h2>
+                    <p class="section--Label">Estamos prontos para o ajudar a importar a sua próxima viatura ou
+                        rentabilizar o seu capital</p>
+                    <a class="section--Label " style="text-decoration: underline;" href="">
+                        Perguntas frequentes
+                    </a>
+            </div>
+        </article>
+    </section>
+</body>
+<footer class="headFoot--Company foot__default" id="foot"></footer>
+
+</html>
