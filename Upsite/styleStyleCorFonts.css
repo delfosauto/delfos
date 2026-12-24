@@ -24,6 +24,7 @@
     --SectionBack: #f8fafc;
     --cor-titulo: #121212;
     --cor-text: #2b2b2b;
+    
     /*Fote*/
     --fontMain: 'Montserrat', sans-serif;
 }
@@ -37,5 +38,258 @@
 html, body{
     width: 100%;
     max-width: 100%;
+    overflow-x: hidden;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+html {
+    scroll-behavior: smooth;
 }
 
+/* Class fonts */
+.Focus_txt--buy {
+    color: var(--Emprasy__Active--Buy);
+    text-decoration: underline;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}
+
+.Focus_txt--invest {
+    color: var(--cor-titulo);
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: -0.01em;
+}
+
+body {
+    font-family: 'Roboto';
+}
+
+.herobuy--titulo {
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 1.22;
+    margin-bottom: 16px;
+    color: var(--EmphasysWhite);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+
+}
+
+.herobuy--texto {
+    font-size: 19px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+   
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.herobuy--apoio {
+    font-size: 19px;
+    line-height: 1.5;
+    font-weight: 500;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    margin-bottom: 32px;
+}
+
+.heroinvest--titulo{
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.22;
+    margin-bottom: 16px;
+    color: var(--EmphasysWhite);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+.heroinvest--texto{
+font-size: 19px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+    color: #F5F7F8;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+.heroinvest--apoio{
+font-size: 19px;
+    line-height: 1.5;
+    font-weight: 500;
+    color: #A7F3D0;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    margin-bottom: 20px;
+}
+
+.Hero_textDestaq {
+    font-weight: 500;
+    font-size: 22px;
+    letter-spacing: -0.01em;
+    color: var(--FocusBuy);
+}
+
+.Hero_textDestaqInvs {
+    font-weight: 500;
+    font-size: 18px;
+    letter-spacing: -0.01em;
+    color: var(--FocusInvest);
+}
+
+.Subtitle--section {
+    font-weight: 500;
+    font-size: 16.5px;
+    line-height: 1.45;
+}
+
+.section--Title {
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 1.25;
+}
+
+.section--Label {
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 1.4;
+    letter-spacing: 0.4px;
+}
+
+.section--Txt {
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 1.25;
+}
+
+.section--Company2 {
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: -0.02;
+}
+
+.section--Company1 {
+    font-weight: 700;
+    font-size: 26px;
+    line-height: 1.2;
+}
+
+.secction__socialvalid--ask>a {
+    margin-top: 16px;
+    text-decoration: underline;
+    line-height: 26px;
+}
+
+/* Botões */
+.button__default--seach {
+    display: inline-block;
+    width: 350px;
+    height: 40px;
+    border: 1.1px solid var(--EmphasysWhite);
+    border-radius: 5px;
+    font-weight: 500;
+    font-size: 18px;
+    text-align: center;
+    line-height: 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15), 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.button__default-hero{
+ width: 90%;
+ background-color: var(--PrimaryCompany1);
+ margin: 0px auto;
+ color: var(--EmphasysWhite);
+ font-size: 6vw;
+}
+
+.button__default {
+    display: flex;
+    justify-content: center;
+    padding-left: 3px;
+    padding-right: 3px;
+    align-items: center;
+    height: 47px;
+    border: 1.1px solid var(--EmphasysWhite);
+    border-radius: 7px;
+    font-weight: 500;
+    font-size: 16px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15), 0 4px 8px rgba(0, 0, 0, 0.08);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+
+
+.button__default--more {
+    background-color: #ffffff00;
+    color: var(--EmphasysWhite);
+}
+.button__default--buy {
+    background-color: var(--FocusBuy);
+    color: var(--EmphasysWhite);
+    width: 140px;
+}
+
+.button__default--buy-seach {
+    background-color: var(--FocusBuy);
+    color: var(--EmphasysWhite);
+    width: 250px;
+    margin-top: 24px;
+}
+.button__default--invest-seach {
+    width: 250px;
+    background-color: var(--FocusInvest);
+    color: var(--EmphasysWhite);
+    margin-top: 24px;   
+}
+
+.button__default--invest {
+    width: 140px;
+    background-color: var(--FocusInvest);
+    color: var(--EmphasysWhite);
+}
+
+.button__default--basic {
+    background-color: var(--PrimaryCompany1);
+    color: var(--EmphasysWhite);
+}
+
+.button__default--ask {
+    background-color: #ffffff00;
+    color: var(--PrimaryCompany1);
+    width: 149px;
+    height: 46px;
+    border: 1.1px solid var(--PrimaryCompany1);
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 15px;
+    text-align: center;
+    line-height: 255%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15), 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+
+.add_cart_btn {
+    position: relative;
+    padding-left: 20px;
+
+}
+
+.add_cart_btn::before {
+    position: absolute;
+    font-family: 'Material Symbols Outlined';
+    content: "\e8cc";
+    left: -6px;
+    
+    font-size: 24px;
+    font-weight: 300;
+}
+
+
+
+.button__Menu--default {
+    display: inline-block;
+    width: 100px;
+    height: 40px;
+    border: 1.1px solid var(--EmphasysWhite);
+    border-radius: 5px;
+    margin-right: 20px;
+    font-weight: 500;
+    font-size: 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15), 0 4px 8px rgba(0, 0, 0, 0.08);
+}

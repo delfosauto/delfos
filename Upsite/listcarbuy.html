@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delfos_Buy</title>
+    <!--Import Css global-->
+    <link rel="stylesheet" href="styleStyleCorFonts.css">
+    <link rel="stylesheet" href="styleMenFoot.css">
+    <!--Import CSS specific-->
+    <link rel="stylesheet" href="styleListCar.css">
+    <!--Import Script global-->
+    <script src="script-Global.js" defer></script>
+    <script src="scriptUP.js" defer></script>
+    <script src="script-dados.js" defer></script>
+    <!--Import Script especific-->
+    <script src="script-Listcar.js" defer></script>
+    <!--Import fonts-->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+</head>
+
+<body>
+    <header class="menu__default">
+        <nav>
+            <button onclick="opemenu()">
+                <span style="font-size: 30px;" class="material-symbols-outlined menu-icon">menu</span>
+            </button>
+
+            <div class="headFoot--Company" id="menu">
+                <button onclick="ofmenu()"><span style="font-size: 30px;"
+                        class="material-symbols-outlined menu-icon">close</span></button>
+                <ul style="list-style: none;">
+                    <li><a href="index.html">Página inicial</a></li>
+                    <li><a href="index.html#LineBuy">Como funciona</a></li>
+                    <li><a href="listcarbuy.html">Comprar Viatura</a></li>
+                    <li><a href="listcarbuy.html">Investir em cotas</a></li>
+                    <li><a>Formulário Importar carro</a></li>
+                    <li><a>Perguntas frequentes</a></li>
+                </ul>
+            </div>
+
+        </nav>
+        <div class="menu__default--logo">
+            <a href="index.html"><img src="imagens/logo rev1.png" alt=""></a>
+            <p style=" margin-bottom: 0px;" class="">STAND CAR Importações</p>
+        </div>
+        <div>
+            <div class=" As_buy">
+                <a onclick="typeCustomer(this)" data-customer="InvesCust" href=""
+                    class="button__Menu--default button__default--invest"><span>Seja um investidor</span></a>
+            </div>
+            <div class=" As_Invest">
+                <a onclick="typeCustomer(this)" data-customer="buyCust" href=""
+                    class="button__Menu--default button__default--buy"><span>Quero comprar </span></a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div style="height: 51px;">Faixa menu</div>
+        <div class="mascara" id="mascara" onclick="ofmenu()"></div>
+        <div style="margin: 10px;">
+            <a href="index.html"><span class="material-symbols-outlined">arrow_back_ios</span></a>
+        </div>
+
+        <section class="main__classificado section__elemento">
+
+            <select class="main__elemento--selection-marca As_buy">
+                <option>Marca</option>
+                <option>BMW</option>
+                <option>Audi</option>
+                <option>Mercedes</option>
+                <option>Tesla</option>
+                <option>BYD</option>
+                <option>Porsche</option>
+            </select>
+            <select class="main__elemento--selection-marca As_buy">
+                <option>Modelo</option>
+            </select>
+            <select class="main__elemento--selection-marca As_buy">
+                <option>Combustível</option>
+                <option>Diesel</option>
+                <option>gasolina</option>
+                <option>híbrido</option>
+            </select>
+            <select class="main__elemento--selection-marca As_buy">
+                <option>Mais recentes</option>
+                <option>Mais barato</option>
+                <option>Mais novo</option>
+                <option>Menos kms</option>
+            </select>
+            <select class="main__elemento--selection-marca As_Invest">
+                <option>Filtrar por Valor</option>
+                <option>Valor cota até 500 €</option>
+                <option>Valor cota até 1000 €</option>
+                <option>Valor cota até 2000 €</option>
+                <option>Valor cota até 3000 €</option>
+            </select>
+            <select class="main__elemento--selection-marca As_Invest">
+                <option>Filtrar prazo de rendimento</option>
+                <option>Período 60 dias</option>
+                <option>Período 90 dias</option>
+            </select>
+            <select class="main__elemento--selection-marca As_Invest">
+                <option>Ordenar por valor de cota</option>
+                <option>ordem Crescente</option>
+                <option>ordem Decrescente</option>
+            </select>
+            <div class="main__seach">
+                <div class="button__default--seach button__default--basic ">
+                    <a><span class="material-symbols-outlined">
+                            search
+                        </span>
+                        <spam> Buscar</spam>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <div class="main__section--Title">
+            <h2 id="sectioTitleSeach" class="section--Company2"></h2>
+        </div>
+
+        <section class="main__classificado" id="main__classificado">
+
+            <div class="main__classificado--bloco" id="17744677">
+                <div class="" style="position: relative;">
+                    <figure>
+                        <img id="foto_0" alt="" title="">
+                    </figure>
+
+                    <div class="selo As_buy">
+                        <div class="selolin">
+                            <div class="selo2"></div>
+                            <div class="selo3">
+                                <span style="font-size: 11px;">Econômia</span>
+                                <span>de </span>
+                                <span id="economia_0" style="font-size: 18px;"></span><span>%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stick As_Invest">
+                        <div class="sticklin">
+                            <div class="stick2"></div>
+                            <div class="stick3">
+                                <div><span style="font-size: 11px;">*Até</span></div>
+                                <div><span id="retorno_0" style="font-size: 18px;"></span><span> €</span></div>
+                                <div><span style="font-size: 11px;">de Retorno</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="main__classificado--tit">
+                    <h2 class="As_buy">
+                        <span id="fabriB_0"></span>
+                        <span id="modB_0"></span>
+                        <span id="versaoB_0"></span>
+                    </h2>
+
+                    <h3 class="As_Invest">
+                        <span id="fabriI_0"></span>
+                        <span id="modI_0"></span>
+                        <span id="versaoI_0"></span>
+                    </h3>
+                </div>
+
+                <div class="main__classificado--price">
+                    <div class="As_buy">
+                        <div>
+                            <span class="section--Txt" style="margin-right: 10px;">Mercado Nacional:</span>
+                            <span class="section--Labe main__classificado--priceNac" id="nacional_0"></span>
+                            <span class="section--Labe main__classificado--priceNac"> €</span>
+                        </div>
+
+                        <div>
+                            <span class="section--Company2" style="margin-right: 10px;">Importação:</span>
+                            <span class="section--Company2" id="importar_0"></span>
+                            <span class="section--Company2"> €</span>
+                        </div>
+                    </div>
+
+                    <div class="main__classificado--priceInvest Subtitle--section As_Invest">
+                        <span style="margin-right: 10px;">Cota mínima:</span>
+                        <span id="cota_0" class="Focus_txt--invest"></span>
+                        <span class="Focus_txt--invest"> €</span>
+                        <span> | em </span>
+                        <span class="Focus_txt--invest" id="dia_0"></span>
+                        <span> dias</span>
+                    </div>
+                </div>
+
+                <div class="main__classificado--informar-carlist">
+                    <div>
+                        <span class="material-symbols-outlined section--Txt">calendar_month</span>
+                        <span id="ano_0" class="section--Labe"></span>
+                    </div>
+
+                    <div>
+                        <span class="material-symbols-outlined section--Txt">pin_road_2</span>
+                        <span id="km_0" class="section--Labe"></span><span> mil</span>
+                    </div>
+
+                    <div>
+                        <span class="material-symbols-outlined section--Txt">local_gas_station</span>
+                        <span id="gas_0" class="section--Labe"></span>
+                    </div>
+                </div>
+
+                <div class="main__classificado--made">
+                    <div>
+                        <span class="section--Txt" style="margin-right: 10px;">Origem:</span>
+                        <span id="pais_0"></span>
+                    </div>
+                    <a class="button__default button__default--buy As_buy" onclick="TypeIdCar(this)"
+                        data-idlink="17744677" href="cardcar.html">Ver detalhes</a>
+                    <a class="button__default button__default--invest As_Invest" onclick="TypeIdCar(this)"
+                        data-idlink="17744677" href="cardcar.html"><span class="add_cart_btn">Garantir Cotas</span></a>
+                </div>
+            </div>
+
+            <div class="main__classificado--bloco" id="1115024">
+                <div class="" style="position: relative;">
+                    <figure>
+                        <img id="foto_1" alt="" title="">
+                    </figure>
+                    <div class="selo As_buy">
+                        <div class="selolin">
+                            <div class="selo2"></div>
+                            <div class="selo3">
+                                <span style="font-size: 11px;">Econômia</span>
+                                <span>de </span>
+                                <span id="economia_1" style="font-size: 18px;"></span><span>%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stick As_Invest">
+                        <div class="sticklin">
+                            <div class="stick2"></div>
+                            <div class="stick3">
+                                <div><span style="font-size: 11px;">*Até</span></div>
+                                <div><span id="retorno_1" style="font-size: 18px;"></span><span> €</span></div>
+                                <div><span style="font-size: 11px;">de Retorno</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="main__classificado--tit">
+                    <h2 class="As_buy"><span id="fabriB_1"></span> <span id="modB_1"></span> <span
+                            id="versaoB_1"></span></h2>
+                    <h3 class="As_Invest"><span id="fabriI_1"></span> <span id="modI_1"></span> <span
+                            id="versaoI_1"></span></h3>
+                </div>
+                <div class="main__classificado--price">
+                    <div class="As_buy">
+                        <div><span class="section--Txt" style="margin-right: 10px;">Mercado Nacional:</span><span
+                                class="section--Labe main__classificado--priceNac" id="nacional_1"></span><span
+                                class="section--Labe main__classificado--priceNac"> €</span> </div>
+                        <div><span class="section--Company2" style="margin-right: 10px;">Importação:</span><span
+                                class="section--Company2" id="importar_1"></span><span class="section--Company2">
+                                €</span></div>
+                    </div>
+                    <div class="main__classificado--priceInvest Subtitle--section  As_Invest">
+                        <span class="" style="margin-right: 10px;">Cota mínima:</span><span id="cota_1"
+                            class="Focus_txt--invest"></span><span class="Focus_txt--invest"> €</span><span> | em
+                        </span><span class="Focus_txt--invest" id="dia_1"></span><span> dias</span>
+                    </div>
+                </div>
+                <div class="main__classificado--informar-carlist">
+                    <div><span class="material-symbols-outlined section--Txt">
+                            calendar_month
+                        </span> <span id="ano_1" class="section--Labe"></span>
+                    </div>
+                    <div>
+                        <span class="material-symbols-outlined section--Txt">pin_road_2</span>
+                        <span id="km_1" class="section--Labe"></span><span> mil</span>
+                    </div>
+                    <div><span class="material-symbols-outlined section--Txt">
+                            local_gas_station</span><span id="gas_1" class="section--Labe"></span>
+                    </div>
+                </div>
+                <div class="main__classificado--made">
+                    <div>
+                        <span class="section--Txt" style="margin-right: 10px;">Origem:</span><span id="pais_1"
+                            class="section--Labe"></span>
+                    </div>
+                    <a class="button__default button__default--buy As_buy" onclick="TypeIdCar(this)"
+                        data-idlink="1115024" href="cardcar.html">Ver detalhes</a>
+                    <a class="button__default button__default--invest As_Invest" onclick="TypeIdCar(this)"
+                        data-idlink="1115024" href="cardcar.html"><span class="add_cart_btn">Garantir Cotas</span></a>
+                </div>
+            </div>
+
+            <div class="main__classificado--bloco" id="218943">
+                <div class="" style="position: relative;">
+                    <figure>
+                        <img id="foto_2" alt="" title="">
+                    </figure>
+                    <div class="selo As_buy">
+                        <div class="selolin">
+                            <div class="selo2"></div>
+                            <div class="selo3">
+                                <span style="font-size: 11px;">Econômia</span>
+                                <span>de </span>
+                                <span id="economia_2" style="font-size: 18px;"></span><span>%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stick As_Invest">
+                        <div class="sticklin">
+                            <div class="stick2"></div>
+                            <div class="stick3">
+                                <div><span style="font-size: 11px;">*Até</span></div>
+                                <div><span id="retorno_2" style="font-size: 18px;"></span><span> €</span></div>
+                                <div><span style="font-size: 11px;">de Retorno</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="main__classificado--tit">
+                    <h2 class="As_buy">
+                        <span id="fabriB_2"></span>
+                        <span id="modB_2"></span>
+                        <span id="versaoB_2"></span>
+                    </h2>
+                    <h3 class="As_Invest">
+                        <span id="fabriI_2"></span>
+                        <span id="modI_2"></span>
+                        <span id="versaoI_2"></span>
+                    </h3>
+                </div>
+
+                <div class="main__classificado--price">
+                    <div class="As_buy">
+                        <div>
+                            <span class="section--Txt" style="margin-right: 10px;">Mercado Nacional:</span>
+                            <span class="section--Labe main__classificado--priceNac" id="nacional_2"></span>
+                            <span class="section--Labe main__classificado--priceNac"> €</span>
+                        </div>
+                        <div>
+                            <span class="section--Company2" style="margin-right: 10px;">Importação:</span>
+                            <span class="section--Company2" id="importar_2"></span>
+                            <span class="section--Company2"> €</span>
+                        </div>
+                    </div>
+                    <div class="main__classificado--priceInvest Subtitle--section  As_Invest">
+                        <span class="" style="margin-right: 10px;">Cota mínima:</span>
+                        <span id="cota_2" class="Focus_txt--invest"></span>
+                        <span class="Focus_txt--invest"> €</span>
+                        <span> | em </span>
+                        <span class="Focus_txt--invest" id="dia_2"></span>
+                        <span> dias</span>
+                    </div>
+                </div>
+
+                <div class="main__classificado--informar-carlist">
+                    <div>
+                        <span class="material-symbols-outlined section--Txt">calendar_month</span>
+                        <span id="ano_2" class="section--Labe"></span>
+                    </div>
+                    <div>
+                        <span class="material-symbols-outlined section--Txt">pin_road_2</span>
+                        <span id="km_2" class="section--Labe"></span><span> mil</span>
+                    </div>
+                    <div>
+                        <span class="material-symbols-outlined section--Txt">local_gas_station</span>
+                        <span id="gas_2" class="section--Labe"></span>
+                    </div>
+                </div>
+
+                <div class="main__classificado--made">
+                    <div>
+                        <span class="section--Txt" style="margin-right: 10px;">Origem:</span>
+                        <span id="pais_2"></span>
+                    </div>
+                    <a class="button__default button__default--buy As_buy" onclick="TypeIdCar(this)"
+                        data-idlink="218943" href="cardcar.html">Ver detalhes</a>
+                    <a class="button__default button__default--invest As_Invest" onclick="TypeIdCar(this)"
+                        data-idlink="218943" href="cardcar.html"><span class="add_cart_btn">Garantir
+                            Cotas</span></a>
+                </div>
+            </div>
+
+            <div class="main__classificado--bloco" id="392117">
+                <div class="" style="position: relative;">
+                    <figure>
+                        <img id="foto_3" alt="" title="">
+                    </figure>
+                    <div class="selo As_buy">
+                        <div class="selolin">
+                            <div class="selo2"></div>
+                            <div class="selo3">
+                                <span style="font-size: 11px;">Econômia</span>
+                                <span>de </span>
+                                <span id="economia_3" style="font-size: 18px;"></span><span>%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stick As_Invest">
+                        <div class="sticklin">
+                            <div class="stick2"></div>
+                            <div class="stick3">
+                                <div><span style="font-size: 11px;">*Até</span></div>
+                                <div><span id="retorno_3" style="font-size: 18px;"></span><span> €</span></div>
+                                <div><span style="font-size: 11px;">de Retorno</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="main__classificado--tit">
+                    <h2 class="As_buy">
+                        <span id="fabriB_3"></span>
+                        <span id="modB_3"></span>
+                        <span id="versaoB_3"></span>
+                    </h2>
+                    <h3 class="As_Invest">
+                        <span id="fabriI_3"></span>
+                        <span id="modI_3"></span>
+                        <span id="versaoI_3"></span>
+                    </h3>
+                </div>
+
+                <div class="main__classificado--price">
+                    <div class="As_buy">
+                        <div>
+                            <span class="section--Txt" style="margin-right: 10px;">Mercado Nacional:</span>
+                            <span class="section--Labe main__classificado--priceNac" id="nacional_3"></span>
+                            <span class="section--Labe main__classificado--priceNac"> €</span>
+                        </div>
+                        <div>
+                            <span class="section--Company2" style="margin-right: 10px;">Importação:</span>
+                            <span class="section--Company2" id="importar_3"></span>
+                            <span class="section--Company2"> €</span>
+                        </div>
+                    </div>
+                    <div class="main__classificado--priceInvest Subtitle--section  As_Invest">
+                        <span class="" style="margin-right: 10px;">Cota mínima:</span>
+                        <span id="cota_3" class="Focus_txt--invest"></span>
+                        <span class="Focus_txt--invest"> €</span>
+                        <span> | em </span>
+                        <span class="Focus_txt--invest" id="dia_3"></span>
+                        <span> dias</span>
+                    </div>
+                </div>
+
+                <div class="main__classificado--informar-carlist">
+                    <div>
+                        <span class="material-symbols-outlined section--Txt">calendar_month</span>
+                        <span id="ano_3" class="section--Labe"></span>
+                    </div>
+                    <div>
+                        <span class="material-symbols-outlined section--Txt">pin_road_2</span>
+                        <span id="km_3" class="section--Labe"></span><span> mil</span>
+                    </div>
+                    <div>
+                        <span class="material-symbols-outlined section--Txt">local_gas_station</span>
+                        <span id="gas_3" class="section--Labe"></span>
+                    </div>
+                </div>
+
+                <div class="main__classificado--made">
+                    <div>
+                        <span class="section--Txt" style="margin-right: 10px;">Origem:</span>
+                        <span id="pais_3"></span>
+                    </div>
+                    <a class="button__default button__default--buy As_buy" onclick="TypeIdCar(this)"
+                        data-idlink="392117" href="cardcar.html">Ver detalhes</a>
+                    <a class="button__default button__default--invest As_Invest" onclick="TypeIdCar(this)"
+                        data-idlink="392117" href="cardcar.html"><span class="add_cart_btn">Garantir Cotas</span></a>
+                </div>
+            </div>
+
+            <div class="main__classificado--bloco" id="3163746">
+                <div class="" style="position: relative;">
+                    <figure>
+                        <img id="foto_4" alt="" title="">
+                    </figure>
+                    <div class="selo As_buy">
+                        <div class="selolin">
+                            <div class="selo2"></div>
+                            <div class="selo3">
+                                <span style="font-size: 11px;">Econômia</span>
+                                <span>de </span>
+                                <span id="economia_4" style="font-size: 18px;"></span><span>%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stick As_Invest">
+                        <div class="sticklin">
+                            <div class="stick2"></div>
+                            <div class="stick3">
+                                <div><span style="font-size: 11px;">*Até</span></div>
+                                <div><span id="retorno_4" style="font-size: 18px;"></span><span> €</span></div>
+                                <div><span style="font-size: 11px;">de Retorno</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="main__classificado--tit">
+                    <h2 class="As_buy">
+                        <span id="fabriB_4"></span>
+                        <span id="modB_4"></span>
+                        <span id="versaoB_4"></span>
+                    </h2>
+                    <h3 class="As_Invest">
+                        <span id="fabriI_4"></span>
+                        <span id="modI_4"></span>
+                        <span id="versaoI_4"></span>
+                    </h3>
+                </div>
+
+                <div class="main__classificado--price">
+                    <div class="As_buy">
+                        <div>
+                            <span class="section--Txt" style="margin-right: 10px;">Mercado Nacional:</span>
+                            <span class="section--Labe main__classificado--priceNac" id="nacional_4"></span>
+                            <span class="section--Labe main__classificado--priceNac"> €</span>
+                        </div>
+                        <div>
+                            <span class="section--Company2" style="margin-right: 10px;">Importação:</span>
+                            <span class="section--Company2" id="importar_4"></span>
+                            <span class="section--Company2"> €</span>
+                        </div>
+                    </div>
+                    <div class="main__classificado--priceInvest Subtitle--section  As_Invest">
+                        <span class="" style="margin-right: 10px;">Cota mínima:</span>
+                        <span id="cota_4" class="Focus_txt--invest"></span>
+                        <span class="Focus_txt--invest"> €</span>
+                        <span> | em </span>
+                        <span class="Focus_txt--invest" id="dia_4"></span>
+                        <span> dias</span>
+                    </div>
+                </div>
+
+                <div class="main__classificado--informar-carlist">
+                    <div>
+                        <span class="material-symbols-outlined section--Txt">calendar_month</span>
+                        <span id="ano_4" class="section--Labe"></span>
+                    </div>
+                    <div>
+                        <span class="material-symbols-outlined section--Txt">pin_road_2</span>
+                        <span id="km_4" class="section--Labe"></span><span> mil</span>
+                    </div>
+                    <div>
+                        <span class="material-symbols-outlined section--Txt">local_gas_station</span>
+                        <span id="gas_4" class="section--Labe"></span>
+                    </div>
+                </div>
+
+                <div class="main__classificado--made">
+                    <div>
+                        <span class="section--Txt" style="margin-right: 10px;">Origem:</span>
+                        <span id="pais_4"></span>
+                    </div>
+                    <a class="button__default button__default--buy As_buy" onclick="TypeIdCar(this)"
+                        data-idlink="3163746" href="cardcar.html">Ver detalhes</a>
+                    <a class="button__default button__default--invest As_Invest" onclick="TypeIdCar(this)"
+                        data-idlink="3163746" href="cardcar.html"><span class="add_cart_btn">Garantir
+                            Cotas</span></a>
+                </div>
+            </div>
+
+            <div class="main__classificado--bloco" id="25221242">
+                <div class="" style="position: relative;">
+                    <figure>
+                        <img id="foto_5" alt="" title="">
+                    </figure>
+                    <div class="selo As_buy">
+                        <div class="selolin">
+                            <div class="selo2"></div>
+                            <div class="selo3">
+                                <span style="font-size: 11px;">Econômia</span>
+                                <span>de </span>
+                                <span id="economia_5" style="font-size: 18px;"></span><span>%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stick As_Invest">
+                        <div class="sticklin">
+                            <div class="stick2"></div>
+                            <div class="stick3">
+                                <div><span style="font-size: 11px;">*Até</span></div>
+                                <div><span id="retorno_5" style="font-size: 18px;"></span><span> €</span></div>
+                                <div><span style="font-size: 11px;">de Retorno</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="main__classificado--tit">
+                    <h2 class="As_buy">
+                        <span id="fabriB_5"></span>
+                        <span id="modB_5"></span>
+                        <span id="versaoB_5"></span>
+                    </h2>
+                    <h3 class="As_Invest">
+                        <span id="fabriI_5"></span>
+                        <span id="modI_5"></span>
+                        <span id="versaoI_5"></span>
+                    </h3>
+                </div>
+
+                <div class="main__classificado--price">
+                    <div class="As_buy">
+                        <div>
+                            <span class="section--Txt" style="margin-right: 10px;">Mercado Nacional:</span>
+                            <span class="section--Labe main__classificado--priceNac" id="nacional_5"></span>
+                            <span class="section--Labe main__classificado--priceNac"> €</span>
+                        </div>
+                        <div>
+                            <span class="section--Company2" style="margin-right: 10px;">Importação:</span>
+                            <span class="section--Company2" id="importar_5"></span>
+                            <span class="section--Company2"> €</span>
+                        </div>
+                    </div>
+                    <div class="main__classificado--priceInvest Subtitle--section  As_Invest">
+                        <span class="" style="margin-right: 10px;">Cota mínima:</span>
+                        <span id="cota_5" class="Focus_txt--invest"></span>
+                        <span class="Focus_txt--invest"> €</span>
+                        <span> | em </span>
+                        <span class="Focus_txt--invest" id="dia_5"></span>
+                        <span> dias</span>
+                    </div>
+                </div>
+
+                <div class="main__classificado--informar-carlist">
+                    <div>
+                        <span class="material-symbols-outlined section--Txt">calendar_month</span>
+                        <span id="ano_5" class="section--Labe"></span>
+                    </div>
+                    <div>
+                        <span class="material-symbols-outlined section--Txt">pin_road_2</span>
+                        <span id="km_5" class="section--Labe"></span><span> mil</span>
+                    </div>
+                    <div>
+                        <span class="material-symbols-outlined section--Txt">local_gas_station</span>
+                        <span id="gas_5" class="section--Labe"></span>
+                    </div>
+                </div>
+
+                <div class="main__classificado--made">
+                    <div>
+                        <span class="section--Txt" style="margin-right: 10px;">Origem:</span>
+                        <span id="pais_5"></span>
+                    </div>
+                    <a class="button__default button__default--buy As_buy" onclick="TypeIdCar(this)"
+                        data-idlink="25221242" href="cardcar.html">Ver detalhes</a>
+                    <a class="button__default button__default--invest As_Invest" onclick="TypeIdCar(this)"
+                        data-idlink="25221242" href="cardcar.html"><span class="add_cart_btn">Garantir
+                            Cotas</span></a>
+                </div>
+            </div>
+
+
+        </section>
+
+
+    </main>
+    <footer class="headFoot--Company foot__default" id="foot"></footer>
+
+</body>
+
+</html>
