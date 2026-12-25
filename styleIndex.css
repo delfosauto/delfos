@@ -4,43 +4,48 @@
 
 /*Iphone 15 pro, Redmi Note 11 Pro 5G - viewport 393 x 852 px*/
 @media (min-width: 385px) and (max-width:400px) {
-    .iscaScreem::after{
+    .iscaScreem::after {
         content: "Iphone 15 pro, Redmi Note 11 Pro 5G - viewport 393 x 852 px";
     }
 }
+
 /*Unknown, 400 x 680 px*/
 @media (min-width: 400px) and (max-width:680px) {
-    .iscaScreem::after{
+    .iscaScreem::after {
         content: "Unknown, 400 x 680 px";
     }
 }
+
 /*Unknown, 370 x 375 px*/
 @media (min-width: 370px) and (max-width:375px) {
-    .iscaScreem::after{
+    .iscaScreem::after {
         content: "Unknown, 370 x 375 px";
     }
 }
+
 /*Iphone 8, 375 x 667 px*/
 @media (min-width: 375px) and (max-width:385px) {
-    .iscaScreem::after{
+    .iscaScreem::after {
         content: "Iphone 8, 375 x 667 px";
     }
 }
+
 /*Doogee S96 Pro, viewport 360*/
 @media (min-width: 355px) and (max-width:370px) {
-    .iscaScreem::after{
+    .iscaScreem::after {
         content: "Doogee S96 Pro, viewport 360";
     }
 }
+
 /*Tablet , viewport (Paisagem): 960 x 600 px, (Retrato): 600 x 960 px*/
 @media (min-width: 680px) and (max-width:1010px) {
-    .iscaScreem::after{
-        content:" (Retrato): 600 x 960 px";
+    .iscaScreem::after {
+        content: " (Retrato): 600 x 960 px";
     }
 }
+
 /**/
-@media (min-width: 1010px) {
-}
+@media (min-width: 1010px) {}
 
 /*Head*/
 .menu__default-hero {
@@ -70,23 +75,89 @@
 }
 
 /*Main*/
+
+
+
 body {
     background-color: var(--SectionDiv);
 }
 
+/*Doogee S96 Pro, viewport 360*/
+@media (min-width: 355px) and (max-width:370px) {
+    .hero__secction-begin {
+        height: 695px;
+        background-size: cover;
+    }
+
+    .hero__secction-begin--top {
+        padding-top: 15vh;
+    }
+
+    .hero__secction-begin--middle {
+        padding-top: 8vh;
+        padding-bottom: 36vh;
+    }
+
+    .hero__secction-begin--bottom>p:nth-child(1) {
+        font-size: 6vw;
+    }
+
+    .hero__secction-begin--bottom>p:nth-child(2) {
+        font-size: 6.4vw;
+        margin-bottom: 8px;
+    }
+    .hero__secction-begin--middle---icon>span {
+        font-size: 40px !important;
+    }
+    .hero__secction-begin--middle---icon>p{
+        font-size: 13px;
+    }
+}
+
+/*Iphone 15 pro, Redmi Note 11 Pro 5G - viewport 393 x 852 px*/
+@media (min-width: 385px) and (max-width:400px) {
+    .hero__secction-begin {
+        height: 852px;
+        background-size: contain;
+    }
+
+    .hero__secction-begin--top {
+        padding-top: 17vh;
+    }
+
+    .hero__secction-begin--middle {
+        padding-top: 8vh;
+        padding-bottom: 37vh;
+    }
+
+    .hero__secction-begin--bottom>p:nth-child(1) {
+        font-size: 8vw;
+    }
+
+    .hero__secction-begin--bottom>p:nth-child(2) {
+        font-size: 7.4vw;
+        margin-bottom: 16px;
+    }
+
+    .hero__secction-begin--middle---icon>span {
+        font-size: 50px !important;
+    }
+    .hero__secction-begin--middle---icon>p{
+        font-size: 16px;
+    }
+}
+
+
+
+
 .hero__secction-begin {
-    height: 100dvh;
     background-image: linear-gradient(to bottom, rgba(128, 128, 128, 0.21)), url(imagens/Fundo_seccão_hero-cel--rev5.jpeg);
-    background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
-
 }
 
 
-.hero__secction-begin--top {
-    padding-top: 17vh;
-}
+.hero__secction-begin--top {}
 
 .menu__default--logo {
     flex-grow: 1;
@@ -95,13 +166,10 @@ body {
 
 .menu__default--logo>a>img {
     width: 250px;
-
 }
 
 .hero__secction-begin--middle {
     color: var(--PrimaryCompanyEmph);
-    padding-top: 8vh;
-    padding-bottom: 37vh;
     display: flex;
     justify-content: center;
 }
@@ -112,24 +180,14 @@ body {
     text-align: center;
 }
 
-.hero__secction-begin--middle---icon>span {
-    font-size: 50px !important;
-}
+
 
 .hero__secction-begin--bottom {
-
     text-align: center;
     color: var(--EmphasysWhite);
 }
 
-.hero__secction-begin--bottom>p:nth-child(1) {
-    font-size: 8vw;
-}
 
-.hero__secction-begin--bottom>p:nth-child(2) {
-    font-size: 7.4vw;
-    margin-bottom: 16px;
-}
 
 .hero__secction-dados {
     display: flex;
@@ -419,11 +477,13 @@ body {
     left: 50%;
     transform: translate(-150px, -100px);
 }
-.Hero__div--seach>div:nth-child(2){
+
+.Hero__div--seach>div:nth-child(2) {
     display: inline-block;
-    
+
 }
-dialog::backdrop{
+
+dialog::backdrop {
     background-color: rgba(248, 250, 252, 0.431);
 }
 
