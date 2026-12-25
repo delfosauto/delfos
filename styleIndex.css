@@ -4,21 +4,39 @@
 
 /*Iphone 15 pro, Redmi Note 11 Pro 5G - viewport 393 x 852 px*/
 @media (min-width: 385px) and (max-width:400px) {
+    .iscaScreem::after{
+        content: "Iphone 15 pro, Redmi Note 11 Pro 5G - viewport 393 x 852 px";
+    }
 }
-/**/
+/*Unknown, 400 x 680 px*/
 @media (min-width: 400px) and (max-width:680px) {
+    .iscaScreem::after{
+        content: "Unknown, 400 x 680 px";
+    }
 }
-/**/
+/*Unknown, 370 x 375 px*/
 @media (min-width: 370px) and (max-width:375px) {
+    .iscaScreem::after{
+        content: "Unknown, 370 x 375 px";
+    }
 }
 /*Iphone 8, 375 x 667 px*/
 @media (min-width: 375px) and (max-width:385px) {
+    .iscaScreem::after{
+        content: "Iphone 8, 375 x 667 px";
+    }
 }
 /*Doogee S96 Pro, viewport 360*/
 @media (min-width: 355px) and (max-width:370px) {
+    .iscaScreem::after{
+        content: "Doogee S96 Pro, viewport 360";
+    }
 }
 /*Tablet , viewport (Paisagem): 960 x 600 px, (Retrato): 600 x 960 px*/
 @media (min-width: 680px) and (max-width:1010px) {
+    .iscaScreem::after{
+        content:" (Retrato): 600 x 960 px";
+    }
 }
 /**/
 @media (min-width: 1010px) {
