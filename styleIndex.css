@@ -1,5 +1,29 @@
 @charset "UTF-8";
 
+/*Media query*/
+
+/*Iphone 15 pro, Redmi Note 11 Pro 5G - viewport 393 x 852 px*/
+@media (min-width: 385px) and (max-width:400px) {
+}
+/**/
+@media (min-width: 400px) and (max-width:680px) {
+}
+/**/
+@media (min-width: 370px) and (max-width:375px) {
+}
+/*Iphone 8, 375 x 667 px*/
+@media (min-width: 375px) and (max-width:385px) {
+}
+/*Doogee S96 Pro, viewport 360*/
+@media (min-width: 355px) and (max-width:370px) {
+}
+/*Tablet , viewport (Paisagem): 960 x 600 px, (Retrato): 600 x 960 px*/
+@media (min-width: 680px) and (max-width:1010px) {
+}
+/**/
+@media (min-width: 1010px) {
+}
+
 /*Head*/
 .menu__default-hero {
     margin: 0 auto;
@@ -33,16 +57,17 @@ body {
 }
 
 .hero__secction-begin {
-    height: 852px;
+    height: 100dvh;
     background-image: linear-gradient(to bottom, rgba(128, 128, 128, 0.21)), url(imagens/Fundo_seccão_hero-cel--rev5.jpeg);
     background-size: contain;
     background-position: center;
+    background-repeat: no-repeat;
 
 }
 
 
 .hero__secction-begin--top {
-    padding-top: 150px;
+    padding-top: 17vh;
 }
 
 .menu__default--logo {
@@ -57,8 +82,8 @@ body {
 
 .hero__secction-begin--middle {
     color: var(--PrimaryCompanyEmph);
-    padding-top: 100px;
-    padding-bottom: 275px;
+    padding-top: 8vh;
+    padding-bottom: 37vh;
     display: flex;
     justify-content: center;
 }
