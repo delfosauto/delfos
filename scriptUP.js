@@ -35,9 +35,6 @@ function opemenu() {
     setTimeout(() => {
         document.getElementById("menu").style.display = `block`;
     }, 100);
-
-
-
 }
 function ofmenu() {
     document.getElementById("menu").style.display = `none`;
