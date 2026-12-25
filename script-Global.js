@@ -8,11 +8,7 @@ document.querySelectorAll(".typeCustomer").forEach((a) => a.addEventListener('cl
 
 /*Load inicial local*/
 /*Foot, menu*/
-console.log(window.innerHeight)
-console.log(window.innerWidth)
-document.getElementById("iscaScreem").innerHTML =
-    "Altura: " + window.innerHeight + "px<br>" +
-    "Largura: " + window.innerWidth + "px";
+
 
 fetch("footer.html")
     .then(res => res.text())
@@ -24,6 +20,10 @@ fetch("menu.html")
         document.getElementById("menuNav").innerHTML = htmlM;
         document.getElementById("menusanduiche").addEventListener('click', opemenu);
     })
+
+document.getElementById("iscaScreem").innerHTML =
+    "Altura: " + window.innerHeight + "px<br>" +
+    "Largura: " + window.innerWidth + "px";
 
 //Funções MENU
 function opemenu() {

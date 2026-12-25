@@ -8,7 +8,7 @@ const OpenPup = document.getElementById("seach");
 /*Atribuição de Evento*/
 document.getElementById("hero__secction-grade--h2Up_ID").addEventListener('click',onchoise)
 document.getElementById("hero__secction-grade--h2Down_ID").addEventListener('click',onchoise)
-
+document.getElementById("menusanduiche").addEventListener('click', opemenu);
 
 
 

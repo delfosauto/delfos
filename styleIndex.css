@@ -2,13 +2,6 @@
 
 /*Media query*/
 
-/*Iphone 15 pro, Redmi Note 11 Pro 5G - viewport 393 x 852 px*/
-@media (min-width: 385px) and (max-width:400px) {
-    .iscaScreem::after {
-        content: "Iphone 15 pro, Redmi Note 11 Pro 5G - viewport 393 x 852 px";
-    }
-}
-
 /*Unknown, 400 x 680 px*/
 @media (min-width: 400px) and (max-width:680px) {
     .iscaScreem::after {
@@ -23,18 +16,11 @@
     }
 }
 
-/*Iphone 8, 375 x 667 px*/
-@media (min-width: 375px) and (max-width:385px) {
-    .iscaScreem::after {
-        content: "Iphone 8, 375 x 667 px";
-    }
-}
+
 
 /*Doogee S96 Pro, viewport 360*/
 @media (min-width: 355px) and (max-width:370px) {
-    .iscaScreem::after {
-        content: "Doogee S96 Pro, viewport 360";
-    }
+    
 }
 
 /*Tablet , viewport (Paisagem): 960 x 600 px, (Retrato): 600 x 960 px*/
@@ -84,6 +70,9 @@ body {
 
 /*Doogee S96 Pro, viewport 360*/
 @media (min-width: 355px) and (max-width:370px) {
+    .iscaScreem::after {
+        content: "Doogee S96 Pro";
+    }
     .hero__secction-begin {
         height: 695px;
         background-size: cover;
@@ -113,9 +102,46 @@ body {
         font-size: 13px;
     }
 }
+/*Iphone 8, 375 x 667 px*/
+@media (min-width: 371px) and (max-width:385px) {
+    .iscaScreem::after {
+        content: "Iphone 8,";
+    }
+    .hero__secction-begin {
+        height: 695px;
+        background-size: cover;
+    }
 
+    .hero__secction-begin--top {
+        padding-top: 15vh;
+    }
+
+    .hero__secction-begin--middle {
+        padding-top: 8vh;
+        padding-bottom: 36vh;
+    }
+
+    .hero__secction-begin--bottom>p:nth-child(1) {
+        font-size: 6vw;
+    }
+
+    .hero__secction-begin--bottom>p:nth-child(2) {
+        font-size: 6.4vw;
+        margin-bottom: 8px;
+    }
+    .hero__secction-begin--middle---icon>span {
+        font-size: 40px !important;
+    }
+    .hero__secction-begin--middle---icon>p{
+        font-size: 13px;
+    }
+
+}
 /*Iphone 15 pro, Redmi Note 11 Pro 5G - viewport 393 x 852 px*/
 @media (min-width: 385px) and (max-width:400px) {
+    .iscaScreem::after {
+        content: "Iphone 15 pro, Redmi Note 11 Pro";
+    }
     .hero__secction-begin {
         height: 852px;
         background-size: contain;
