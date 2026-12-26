@@ -22,7 +22,7 @@ fetch("menu.html")
     })
 
 document.getElementById("iscaScreem").innerHTML =
-    "Altura: " + window.innerHeight + "px<br>" +
+    "Altura: " + window.innerHeight + "px<br>"+"Altura Visivel: "+window.visualViewport.height+"px<br>" +
     "Largura: " + window.innerWidth + "px";
 
 //Funções MENU

@@ -75,16 +75,16 @@ body {
     }
     .hero__secction-begin {
         height: 695px;
-        background-size: contain;
+        background-size: cover;
     }
 
     .hero__secction-begin--top {
-        padding-top: 15vh;
+        padding-top: 12vh;
     }
 
     .hero__secction-begin--middle {
         padding-top: 8vh;
-        padding-bottom: 36vh;
+        padding-bottom: 34vh;
     }
 
     .hero__secction-begin--bottom>p:nth-child(1) {
@@ -246,7 +246,7 @@ body {
 
 .hero__secction-grade {
 
-    height: 1350px;
+    height: 1300px;
 }
 
 .hero__secction-grade--h2 {
