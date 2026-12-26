@@ -75,7 +75,7 @@ body {
     }
     .hero__secction-begin {
         height: 695px;
-        background-size: cover;
+        background-size: contain;
     }
 
     .hero__secction-begin--top {
@@ -108,7 +108,7 @@ body {
         content: "Iphone 8,";
     }
     .hero__secction-begin {
-        height: 695px;
+        height: 100dvh;
         background-size: cover;
     }
 
