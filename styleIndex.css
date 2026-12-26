@@ -245,14 +245,27 @@ body {
 }
 
 .hero__secction-grade {
-
+    position: relative;
     height: 1300px;
+}
+
+.hero__secction-grade--h2Down {
+    display: flex;
+    padding-left: 7%;
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    align-items: center;
+}
+
+.hero__secction-grade--h2Down>h2 {
+
+    width: 150px;
 }
 
 .hero__secction-grade--h2 {
     display: flex;
     padding-left: 7%;
-
 }
 
 .hero__secction-grade--h2---icon {
