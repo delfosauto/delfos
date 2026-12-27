@@ -1,15 +1,32 @@
-window.addEventListener("scroll", function() {
-    console.log("Posição atual:", window.scrollY);
-});
-
 /*Defição de constatntes local*/
 const OpenPup = document.getElementById("seach");
+let LogoMenu = document.getElementById("logoMenu");
+let MenuDefaultLogo = document.getElementById("menu__default--logoID");
+let MenuDefaultHero = document.querySelector(".menu__default-hero");
+
+/*Função posição da página*/
+window.addEventListener("scroll", () => {
+        let posicion = window.scrollY;
+        /*console.log("Posição atual:", posicion);*/
+        if (posicion > 132) {
+                LogoMenu.src = "imagens/logo_rev2.png";
+                MenuDefaultLogo.src = "";
+                MenuDefaultHero.style.backgroundColor = " rgba(250, 250, 250, 0.9)";
+        }
+        else if (posicion < 132) {
+                LogoMenu.src = "";
+                MenuDefaultLogo.src = "imagens/logo rev1.png";
+                MenuDefaultHero.style.backgroundColor = " rgba(128, 128, 128, 0.3)";
+        }
+});
+
+
+
 
 /*Atribuição de Evento*/
-document.getElementById("hero__secction-grade--h2Up_ID").addEventListener('click',onchoise)
-document.getElementById("hero__secction-grade--h2Down_ID").addEventListener('click',onchoise)
+document.getElementById("hero__secction-grade--h2Up_ID").addEventListener('click', onchoise)
+document.getElementById("hero__secction-grade--h2Down_ID").addEventListener('click', onchoise)
 document.getElementById("menusanduiche").addEventListener('click', opemenu);
-
 
 
 /*Created listcar page*/
@@ -51,12 +68,12 @@ function Mandrake(e) {
 
 /*Proxima pagina, ver todos */
 function onchoise() {
-    if (!perfil || perfil === "") {
-        OpenPup.showModal()
-    }
-    else {
-        window.location.href = "listcarbuy.html";
-    }
+        if (!perfil || perfil === "") {
+                OpenPup.showModal()
+        }
+        else {
+                window.location.href = "listcarbuy.html";
+        }
 }
 
-  
+

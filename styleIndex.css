@@ -43,7 +43,7 @@
     width: 100%;
     position: fixed;
     z-index: 9999;
-    background-color: rgba(128, 128, 128, 0.3);
+    transition: background-color 0.35s ease-in-out;
     color: var(--PrimaryCompany1);
     box-shadow: 3px 5px 5px rgba(0, 0, 0, 0.2);
 }
@@ -190,6 +190,9 @@ body {
     text-align: center;
 }
 
+.menu__default--logo>img {
+    width: 150px;
+}
 .menu__default--logo>a>img {
     width: 250px;
 }
