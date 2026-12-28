@@ -31,7 +31,7 @@ document.getElementById("menusanduiche").addEventListener('click', opemenu);
 
 /*Created listcar page*/
 //Elementos pagina
-for (i = 0; i <= 3; i++) {
+for (i = 0; i <= 2; i++) {
         document.getElementById("foto_" + i).src = "compras/" + BDInvest[i].IdSite + ".png";
         document.getElementById("fabri_" + i).innerText = carros[i].fabricante;
         document.getElementById("mod_" + i).innerText = carros[i].modelo;
@@ -65,6 +65,18 @@ function Mandrake(e) {
         }
 
 }
+
+/*Transição de slides*/
+let slides = document.querySelectorAll(".Art-slide");
+let slidesAtual = 0
+console.log("Total slides;"+slides);
+console.log("segundo slides;"+slides[1]);
+setInterval( ()=>{
+slides[slidesAtual].classList.remove ("slideActive");
+slidesAtual = (slidesAtual+1)%2
+slides[slidesAtual].classList.add ("slideActive");
+},5000);
+
 
 /*Proxima pagina, ver todos */
 function onchoise() {

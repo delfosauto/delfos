@@ -91,7 +91,10 @@ console.log("Index do BD (idlink)" + LineInvest);
 for (let a = 1; a <= BDInvest[LineInvest].NCotas; a++) {
     let local = document.getElementById("price_simu");
     //create div e Label    
-    local.appendChild(document.createElement("div")).appendChild(document.createElement("label")).id = a + "__simu--label";
+    local.appendChild(document.createElement("div")).id = a;
+    let localDiv = document.getElementById(a);
+    localDiv.classList.add("section__Price--simuDiv");
+    localDiv.appendChild(document.createElement("label")).id = a + "__simu--label";
     let tempLabel = document.getElementById(a + "__simu--label");
     tempLabel.htmlFor = a + "__simu--input";
     //create imput e atribui parametros
@@ -100,18 +103,18 @@ for (let a = 1; a <= BDInvest[LineInvest].NCotas; a++) {
     tempInput.setAttribute("type", "radio");
     tempInput.setAttribute("name", "option");
 
-    tempLabel.appendChild(document.createElement("span")).id = a;
-    let tempSpan = document.getElementById(a);
+    tempLabel.appendChild(document.createElement("span")).id = a + "__simu--span";
+    let tempSpan = document.getElementById(a + "__simu--span");
     tempSpan.innerText = " " + a + " Cota " + "(" + (BDInvest[LineInvest].Mincota * a + " €") + ")";
-    tempSpan.addEventListener('click', LLInvest);
+    localDiv.addEventListener('click', LLInvest);
     // tempInput.addEventListener('click', LLInvest);
     
 }
 /*Inative cota */
 
-let i = document.querySelectorAll("label>span").forEach(function (a) {
+let i = document.querySelectorAll(".section__Price--simuDiv").forEach(function (a) {
     if (a.id > (BDInvest[linha].NCotas - BDInvest[linha].ReservCotas)) {
-        // console.log("Cotas reservadas " + a.id);
+        console.log("Cotas reservadas " + a.id);
         a.classList.add("section__Price--Reservado");
     }
 })
@@ -202,15 +205,18 @@ for (let z = 1; z < BdAudio[linha].length; z++) {
 
 /*Screen calculation */
 function LLInvest(e) {
-    let id = e.target.id;
+    let id = e.currentTarget.id;
+    //console.log("Deveira aqui exibir o ID"+id)
     let LL = document.getElementById("section__Price--gainDivdiv-LL");
     let LLPorc = document.getElementById("section__Price--gainDivdiv-LLPorc");
     let term = document.getElementById("section__Price--gainDivdiv-term");
+    let Inves = document.getElementById("section__Price--gainDivdiv-Inves");
     let LLCalc = id * (BDInvest[linha].profit / BDInvest[linha].NCotas);
     //Add date
     LL.innerText = LLCalc;
     LLPorc.innerText = BDInvest[LineInvest].profitPorc;
     term.innerText = BDInvest[LineInvest].prazo;
+    Inves.innerText = id*BDInvest[linha].Mincota;
     localStorage.setItem("valor", LLCalc);
     localStorage.setItem("NCotas", id);
     localStorage.setItem("CotaMin", BDInvest[linha].Mincota);
