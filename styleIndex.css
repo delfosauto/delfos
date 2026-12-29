@@ -237,7 +237,7 @@ body {
 .hero__secction-slide {
     width: 98%;
     min-height: 280px;
-    overflow: auto;
+    
     margin: auto;
     padding-top: 42px;
     padding-bottom: 42px;
@@ -258,7 +258,6 @@ body {
     background-position: center;
     text-align: right;
     display: grid;
-    justify-items: end;
     
 }
 
@@ -269,7 +268,7 @@ body {
     pointer-events: none;
     object-position: center;
     object-fit: cover;
-    flex: 1 0 100%;
+    
     opacity: 0;
     transition: opacity 1s ease-in-out;
 }
@@ -280,6 +279,7 @@ body {
 
 .hero__secction--subdiv-invest, .hero__secction--subdiv-buy{
     padding: 15px;
+   
 }
 
 .hero__secction-dados--base {

@@ -1,8 +1,17 @@
 
 /*Constantes*/
+//Global
+let perfil = localStorage.getItem("TypeCustomer");
+let AsBuy = document.querySelectorAll('.As_buy');
+let AsInvest = document.querySelectorAll(".As_Invest");
+
+if (perfil === "InvesCust") {
+    AsBuy.forEach(function (b) { return b.style.display = `none`; });
+}
+
+
 //Local
 let IdLink = localStorage.getItem("IdLink");
-let customer = localStorage.getItem("TypeCustomer");
 let CarCapitalStor = localStorage.getItem("CotaMin");
 let CarCotasStor = localStorage.getItem("NCotas");
 let CarPrazoStor = localStorage.getItem("Prazo");
@@ -31,7 +40,7 @@ CarCotas.innerText = CarCotasStor;
 CarPrazo.innerText = CarPrazoStor;
 CarLL.innerText = CarLLStor;
 //BTM's submit, agree, Msg
-if (customer == "buyCust") {
+if (perfil == "buyCust") {
     send.innerText = "Enviar pedido";
     send.classList.add("button__default--buy");
     agree.classList.add("Section__form--check-agree-buy");
@@ -73,7 +82,7 @@ document.getElementById('Section__form').addEventListener('submit', function (e)
     status.innerText = "Enviando...";
 
     const dados = {
-        typecustomer: localStorage.getItem("TypeCustomer"),
+        perfil: localStorage.getItem("TypeCustomer"),
         idlink: localStorage.getItem("IdLink"),
         nome: document.getElementById('nome').value,
         sobrenome: document.getElementById('sobrenome').value,

@@ -211,7 +211,7 @@ function LLInvest(e) {
     let term = document.getElementById("section__Price--gainDivdiv-term");
     let LLCalc = id * (BDInvest[linha].profit / BDInvest[linha].NCotas);
     //Add date
-    LL.innerText = LLCalc;
+    LL.innerText =Number(LLCalc.toFixed(1));
     LLPorc.innerText = BDInvest[LineInvest].profitPorc;
     term.innerText = BDInvest[LineInvest].prazo;
     localStorage.setItem("valor", LLCalc);
